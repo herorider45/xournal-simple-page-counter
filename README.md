@@ -1,10 +1,12 @@
 
+# Xournal++ simple page counter 
+
 
 **Overview**
 
-Are you tired to accidentaly get sent to page 1 of your document, for a failed "alt+tab" shortcut press? well I am. 
+Are you tired to accidentaly get sent to page 1 of your document in xournal++, for a failed "alt+tab" shortcut press? well I am. 
 This plugin adds a simple page number viewer in the toolbar, only showing current page number, and total pages of the document. It has no clickable fields. This way you can't accidentaly click on it, and get sent to page 1 of your document, while using shortcuts that include the `tab` accelerator.
-Here is an example of the plugin in the toolbar. ![[Pasted image 20261128130844.png]]
+Here is an example of the plugin in the toolbar. (image coming soon)
 
 
 **How to install**
